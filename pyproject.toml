@@ -1,0 +1,44 @@
+[project]
+name = "forkcast"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Brandon Fung", email = "brandon.fung408@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "bitsandbytes>=0.50.2",
+    "datasets>=5.2.0",
+    "duckdb>=2.0.1",
+    "mlflow>=3.18.1",
+    "pandas>=3.1.2",
+    "peft>=0.22.0",
+    "pgvector>=0.5.1",
+    "polars>=2.2.0",
+    "psycopg[binary]>=3.3.10",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.10.0",
+    "sentence-transformers>=6.3.0",
+    "sqlalchemy>=2.1.10",
+    "torch>=2.15.0",
+    "transformers>=5.27.0",
+    "trl>=1.20.0",
+]
+
+[project.scripts]
+forkcast = "forkcast:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

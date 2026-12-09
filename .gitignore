@@ -1,0 +1,28 @@
+# Data (Yelp terms: don't redistribute)
+data/
+interview_questions.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.pem
+
+# ML artifacts
+mlruns/
+mlartifacts/
+models/
+*.safetensors
+*.bin
+*.pt
+wandb/
+
+# OS / editor
+.DS_Store
+.vscode/settings.json
+*:Zone.Identifier
+

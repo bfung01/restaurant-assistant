@@ -1,0 +1,16 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: forkcast-db
+    environment:
+      POSTGRES_USER: forkcast
+      POSTGRES_PASSWORD: forkcast_local_only
+      POSTGRES_DB: forkcast
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  pgdata:
