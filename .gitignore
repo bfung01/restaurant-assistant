@@ -1,6 +1,5 @@
-# Data (Yelp terms: don't redistribute)
+# Data
 data/
-interview_questions.md
 
 # Python
 .venv/
