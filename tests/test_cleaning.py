@@ -35,8 +35,8 @@ def test_parse_category(raw, expected):
     assert parse_category(raw) == expected
 
 
-@pytest.mark.parametrize(("raw", "expected"), [("1", 1), ("2", 2), ("3", 3), ("4", 3)])
-def test_parse_price_merges_top_two_levels(raw, expected):
+@pytest.mark.parametrize(("raw", "expected"), [("1", 1), ("2", 2), ("3", 3), ("4", 4)])
+def test_parse_price(raw, expected):
     assert parse_price(raw) == expected
 
 

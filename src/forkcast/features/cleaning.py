@@ -3,7 +3,7 @@ import re
 
 QUOTED = re.compile(r"u?'([^']*)'")
 BOOLS = {"True": True, "False": False}
-PRICES = {"1": 1, "2": 2, "3": 3, "4": 3}
+PRICES = {"1": 1, "2": 2, "3": 3, "4": 4}
 NOISE_LEVELS = {
     "quiet": "quiet",
     "average": "average",
